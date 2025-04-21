@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "ES2016", // Keep target suitable for Node.js LTS
+    "module": "CommonJS", // Keep CommonJS for Node.js server compatibility. Frontend bundler will handle client modules.
+    "lib": ["ES2016", "DOM", "DOM.Iterable"], // Add DOM types for React/browser environment
+    "jsx": "react-jsx", // Enable JSX transform for React
+    "outDir": "./dist", // Server build output directory
+    "rootDir": "./src", // Root of source files
+    "strict": true,
+    "esModuleInterop": true, // Essential for CommonJS/ESM interop
+    "allowSyntheticDefaultImports": true, // Allows default imports from modules with no default export (often helpful)
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Module Resolution Options */
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "baseUrl": "./",
+    "paths": {
+      "@server/*": ["src/server/*"],
+      "@client/*": ["src/client/*"]
+    },
+
+    /* Advanced Options */
+    "sourceMap": true, // Generate source maps for debugging
+    // "noImplicitAny": true, // Consider enabling later for stricter checks
+  },
+  "include": [
+    "src/**/*" // Include all TS/TSX files in the src directory
+  ],
+  "exclude": [
+    "node_modules",
+    "dist", // Exclude the build output directory
+    "**/*.spec.ts"
+    // Add client build output folder here if different from root 'dist' (e.g., "src/client/build")
+  ]
+}
