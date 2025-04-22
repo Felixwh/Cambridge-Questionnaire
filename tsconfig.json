@@ -18,8 +18,8 @@
     "resolveJsonModule": true,
     "baseUrl": "./",
     "paths": {
-      "@server/*": ["src/server/*"],
-      "@client/*": ["src/client/*"]
+      "@server/*": ["src/backend/*"] // Assuming backend code lives here
+      // Remove client path if not needed by backend: "@client/*": ["src/client/*"]
     },
 
     /* Advanced Options */
@@ -27,11 +27,15 @@
     // "noImplicitAny": true, // Consider enabling later for stricter checks
   },
   "include": [
-    "src/**/*" // Include all TS/TSX files in the src directory
+    // Adjust this to include only non-frontend source directories
+    "src/backend/**/*" // Example: Only include backend code
+    // Add other relevant non-frontend directories if they exist, e.g., "src/shared/**/*"
   ],
   "exclude": [
     "node_modules",
     "dist", // Exclude the build output directory
+    "src/frontend", // Explicitly exclude the Next.js frontend directory
+    "src/client",   // Explicitly exclude the Vite client directory
     "**/*.spec.ts"
     // Add client build output folder here if different from root 'dist' (e.g., "src/client/build")
   ]

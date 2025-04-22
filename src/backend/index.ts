@@ -5,7 +5,8 @@ dotenv.config(); // Load environment variables from .env file
 // Now import modules that might use environment variables
 import express, { Request, Response } from 'express';
 import cors from 'cors'; // Import cors
-import connectDB from './db/connection'; 
+import connectDB from './db/connection';
+import questionnaireRoutes from './routes/questionnaireRoutes'; // Import the router
 
 // Connect to Database
 connectDB();
@@ -18,7 +19,13 @@ const port = process.env.PORT || 3001; // Use environment variable or default to
 // You might want to restrict this in production
 app.use(cors()); // Use cors middleware
 
-// Define a simple API route
+// Add middleware to parse JSON request bodies
+app.use(express.json()); // <-- Add this line
+
+// Mount the questionnaire routes under the /api path
+app.use('/api', questionnaireRoutes); // <-- Add this line
+
+// Define a simple API route (can be kept or removed if questionnaireRoutes covers it)
 app.get('/api/hello', (req: Request, res: Response) => {
   res.json({ message: 'Hello from the Backend!' }); // Send JSON response
 });
