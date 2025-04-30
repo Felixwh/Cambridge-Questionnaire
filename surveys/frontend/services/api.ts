@@ -112,6 +112,7 @@ export const checkExistingResponse = async (surveyId: string, questionId: string
 // Fetch all surveys
 export const fetchSurveys = async (): Promise<Survey[]> => {
     const response = await fetch(`${API_BASE_URL}/surveys`);
+    console.log(response);
     return handleResponse<Survey[]>(response);
 };
 
