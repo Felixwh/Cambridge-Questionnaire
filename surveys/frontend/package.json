@@ -8,17 +8,22 @@
     "start": "next start"
   },
   "dependencies": {
-    "@mantine/core": "latest",
+    "@mantine/core": "^7.5.0",
+    "@mantine/hooks": "^7.5.0",
     "@tabler/icons-react": "2.47.0",
     "next": "latest",
+    "postcss": "^8.4.35",
+    "postcss-nested": "^6.0.1",
     "postcss-preset-mantine": "^1.17.0",
     "postcss-simple-vars": "^7.0.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
+    "@types/node": "^20.11.0",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
+    "eslint": "^8.56.0",
     "typescript": "^5.8.3"
   }
 }
