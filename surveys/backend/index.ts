@@ -1,5 +1,4 @@
 import express from 'express';
-import cors from 'cors';
 import questionnaireRoutes from './routes/questionnaireRoutes';
 import ltiRoutes from './routes/ltiRoutes';
 import { connectDB } from './db/connection';
@@ -11,11 +10,10 @@ dotenv.config({ path: path.resolve(__dirname, '.env') });
 
 const app = express();
 
-// CORS configuration
+// Trust proxy for Vercel
 app.set('trust proxy', true);
 
 // Middleware
-app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
