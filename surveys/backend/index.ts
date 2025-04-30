@@ -10,7 +10,6 @@ import path from 'path';
 dotenv.config({ path: path.resolve(__dirname, '.env') });
 
 const app = express();
-const PORT = process.env.PORT || 3001;
 
 // Middleware
 app.use(cors());
@@ -24,7 +23,5 @@ connectDB();
 app.use('/api', questionnaireRoutes);
 app.use('/lti', ltiRoutes);
 
-// Start server
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-});
+// Export the Express app for Vercel
+export default app;
