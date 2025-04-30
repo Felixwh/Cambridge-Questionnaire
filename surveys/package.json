@@ -1,0 +1,13 @@
+{
+  "name": "surveys",
+  "version": "1.0.0",
+  "description": "Surveys application with independent frontend and backend",
+  "scripts": {
+    "dev": "concurrently \"cd frontend && npm run dev\" \"cd backend && npm run dev\"",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "private": true
+} 

@@ -1,0 +1,24 @@
+{
+  "name": "surveys-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for the surveys application",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@mantine/core": "latest",
+    "@tabler/icons-react": "2.47.0",
+    "next": "latest",
+    "postcss-preset-mantine": "^1.17.0",
+    "postcss-simple-vars": "^7.0.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.8.3"
+  }
+}

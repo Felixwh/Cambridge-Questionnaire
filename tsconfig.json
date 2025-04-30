@@ -6,7 +6,7 @@
     "lib": ["ES2016", "DOM", "DOM.Iterable"], // Add DOM types for React/browser environment
     "jsx": "react-jsx", // Enable JSX transform for React
     "outDir": "./dist", // Server build output directory
-    "rootDir": "./src", // Root of source files
+    "rootDir": "./surveys",
     "strict": true,
     "esModuleInterop": true, // Essential for CommonJS/ESM interop
     "allowSyntheticDefaultImports": true, // Allows default imports from modules with no default export (often helpful)
@@ -18,8 +18,7 @@
     "resolveJsonModule": true,
     "baseUrl": "./",
     "paths": {
-      "@server/*": ["src/backend/*"] // Assuming backend code lives here
-      // Remove client path if not needed by backend: "@client/*": ["src/client/*"]
+      "@server/*": ["surveys/backend/*"]
     },
 
     /* Advanced Options */
@@ -27,16 +26,13 @@
     // "noImplicitAny": true, // Consider enabling later for stricter checks
   },
   "include": [
-    // Adjust this to include only non-frontend source directories
-    "src/backend/**/*" // Example: Only include backend code
-    // Add other relevant non-frontend directories if they exist, e.g., "src/shared/**/*"
+    "surveys/backend/**/*"
   ],
   "exclude": [
     "node_modules",
-    "dist", // Exclude the build output directory
-    "src/frontend", // Explicitly exclude the Next.js frontend directory
-    "src/client",   // Explicitly exclude the Vite client directory
+    "dist",
+    "surveys/frontend",
+    "src/client",
     "**/*.spec.ts"
-    // Add client build output folder here if different from root 'dist' (e.g., "src/client/build")
   ]
 }
