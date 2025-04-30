@@ -37,4 +37,4 @@ connectDB().catch(err => {
 });
 
 // Export the Express app for Vercel
-export default app;
+module.exports = app;
