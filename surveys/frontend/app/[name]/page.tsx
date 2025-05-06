@@ -93,7 +93,7 @@ export default function SurveyPage() {
           key={question._id} 
           shadow="sm" 
           p="xl" 
-          radius="md" 
+          radius="xs" 
           withBorder
           style={{ 
             transition: 'transform 0.2s ease',
@@ -128,7 +128,7 @@ export default function SurveyPage() {
                     color={responses[question._id] === value ? "dark" : "gray"}
                     onClick={() => handleResponseChange(question._id, value)}
                     size="md"
-                    radius="sm"
+                    radius="xs"
                     style={{
                       minWidth: '40px',
                       transition: 'all 0.2s ease',
@@ -276,8 +276,10 @@ export default function SurveyPage() {
 
         <Group justify="center" mt="xl" mb="xl">
           <Button
+            variant='outline'
+            color='grey'
             size="lg"
-            radius="md"
+            radius="xs"
             onClick={handleSubmit}
             loading={submitting}
             disabled={submitting || questions.some(q => !responses[q._id])}
