@@ -11,7 +11,7 @@
     "@mantine/core": "^7.5.0",
     "@mantine/hooks": "^7.5.0",
     "@tabler/icons-react": "2.47.0",
-    "next": "latest",
+    "next": "15.5.8",
     "postcss": "^8.4.35",
     "postcss-nested": "^6.0.1",
     "postcss-preset-mantine": "^1.17.0",
